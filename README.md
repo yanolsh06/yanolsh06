@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi there 👋 I'm Yan Olshevskyy
 
-<!--
-**yanolsh06/yanolsh06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third-year Electrical Engineering student at York University specializing in embedded systems, digital hardware diagnostics, and real-time control logic.
 
-Here are some ideas to get you started:
+### 🔭 What I'm Working On
+* Developing closed-loop automation hardware and microcontroller-based devices.
+* Optimizing data-logging configurations and multi-threaded event workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Core Tech Stack
+* **Languages:** C, C#, Python, Java, MATLAB, Bash, RISC-V Assembly
+* **Frameworks & Tools:** ESP-IDF, MCUXpresso, Firmata4j, I2C, JUnit, AutoCAD, LTspice
+
+### 📬 How to Reach Me
+* **LinkedIn:** [linkedin.com/in/yanolshevskyy](https://linkedin.com/in/yanolshevskyy/)
+* **Email:** yanolsh1@my.yorku.ca
