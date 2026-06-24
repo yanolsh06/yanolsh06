@@ -12,4 +12,4 @@ Third-year Electrical Engineering student at York University specializing in emb
 
 ### 📬 How to Reach Me
 * **LinkedIn:** [linkedin.com/in/yanolshevskyy](https://linkedin.com/in/yanolshevskyy/)
-* **Email:** yanolsh1@my.yorku.ca
+* **Email:** yanolsh06@gmail.com
